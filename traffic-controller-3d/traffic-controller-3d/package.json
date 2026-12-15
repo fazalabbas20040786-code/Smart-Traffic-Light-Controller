@@ -1,0 +1,11 @@
+{
+  "name": "traffic-controller-3d",
+  "version": "1.0.0",
+  "description": "Interactive 3D traffic light simulation driven by a cycle-accurate JavaScript port of a Verilog FSM.",
+  "scripts": {
+    "test": "node test/fsm.test.js",
+    "start": "npx --yes http-server . -p 8080 -c-1"
+  },
+  "keywords": ["verilog", "fpga", "threejs", "traffic-simulation", "finite-state-machine", "digital-design", "webgl"],
+  "license": "MIT"
+}
